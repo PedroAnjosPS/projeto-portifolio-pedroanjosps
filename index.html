@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfólio de Pedro Henrique dos Anjos Pereira Sanches — Desenvolvedor Back-end & Full-Stack com foco em Java, Spring Boot, C#, PHP e bancos relacionais."
+  />
+  <meta property="og:title" content="Pedro dos Anjos — Desenvolvedor Back-end & Full-Stack" />
+  <meta
+    property="og:description"
+    content="Projetos em Java, Spring Boot, Full-Stack, C#, PHP, JavaScript e GameMaker."
+  />
+  <title>Pedro dos Anjos — Portfólio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Faixa cromática retrô no topo -->
+  <div class="color-ribbon" aria-hidden="true">
+    <span class="r-crimson"></span>
+    <span class="r-orange"></span>
+    <span class="r-gold"></span>
+    <span class="r-cobalt"></span>
+  </div>
+
+  <!-- Navegação -->
+  <header class="site-header" id="topo">
+    <div class="container nav-inner">
+      <a href="#topo" class="brand" aria-label="Pedro dos Anjos — Início">
+        <span class="cartridge-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 24" fill="none">
+            <rect x="2" y="2" width="24" height="20" rx="2.5" stroke="currentColor" stroke-width="2" />
+            <rect x="6" y="6" width="16" height="9" rx="1" fill="currentColor" opacity="0.22" />
+            <path d="M6 12h16" stroke="#ff6b2b" stroke-width="2.2" />
+            <path d="M6 9.5h16" stroke="#2a6df4" stroke-width="2.2" />
+            <path d="M8 22v-3h12v3" stroke="currentColor" stroke-width="1.8" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong id="brand-name">Pedro dos Anjos</strong>
+          <small class="mono">@PedroAnjosPS</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#stack">Tecnologias</a>
+        <a href="#repositorios">Repositórios</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="btn-theme"
+          class="theme-switch"
+          type="button"
+          title="Alternar entre tema escuro e tema claro"
+        >
+          <span class="theme-led" aria-hidden="true"></span>
+          <span class="pixel-tag" id="theme-label">ESCURO</span>
+        </button>
+
+        <button
+          id="btn-menu"
+          class="icon-btn menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Abrir menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO — APRESENTAÇÃO COM FOTO EM DESTAQUE -->
+    <section class="hero">
+      <div class="hero-diagonal" aria-hidden="true"></div>
+
+      <!-- Silhueta de fundo: Controle DualShock (PS1/PS2/PS3) -->
+      <svg class="bg-deco deco-dualshock" viewBox="0 0 260 170" fill="none" aria-hidden="true">
+        <path d="M58 38 C36 38 22 58 18 96 C14 134 26 154 44 154 C58 154 68 140 78 118 L94 110 H166 L182 118 C192 140 202 154 216 154 C234 154 246 134 242 96 C238 58 224 38 202 38 C186 38 176 46 164 46 H96 C84 46 74 38 58 38 Z" stroke="var(--cobalt-bright)" stroke-width="2.2" />
+        <!-- Gatilhos L1/R1 -->
+        <path d="M46 38 C50 26 74 24 86 36 M214 38 C210 26 186 24 174 36" stroke="var(--cobalt-bright)" stroke-width="2" />
+        <!-- D-Pad -->
+        <path d="M54 64 H66 V76 H78 V88 H66 V100 H54 V88 H42 V76 H54 Z" stroke="var(--gold)" stroke-width="1.8" />
+        <!-- Analógicos -->
+        <circle cx="98" cy="108" r="15" stroke="var(--cobalt-bright)" stroke-width="2" />
+        <circle cx="98" cy="108" r="8" stroke="var(--cobalt-bright)" stroke-width="1.4" stroke-dasharray="3 3" />
+        <circle cx="162" cy="108" r="15" stroke="var(--cobalt-bright)" stroke-width="2" />
+        <circle cx="162" cy="108" r="8" stroke="var(--cobalt-bright)" stroke-width="1.4" stroke-dasharray="3 3" />
+        <!-- Select / Start -->
+        <rect x="112" y="76" width="12" height="5" rx="1.5" stroke="var(--gold)" stroke-width="1.5" />
+        <polygon points="136,76 148,78.5 136,81" stroke="var(--gold)" stroke-width="1.5" />
+        <!-- Botões de face -->
+        <circle cx="200" cy="64" r="6" stroke="var(--gold)" stroke-width="1.8" />
+        <circle cx="215" cy="79" r="6" stroke="var(--crimson)" stroke-width="1.8" />
+        <circle cx="200" cy="94" r="6" stroke="var(--cobalt-bright)" stroke-width="1.8" />
+        <circle cx="185" cy="79" r="6" stroke="var(--orange)" stroke-width="1.8" />
+      </svg>
+
+      <!-- Silhueta de fundo: Anel Dourado Clássico -->
+      <svg class="bg-deco deco-ring" viewBox="0 0 110 110" fill="none" aria-hidden="true">
+        <circle cx="55" cy="55" r="40" stroke="var(--gold)" stroke-width="3.5" />
+        <circle cx="55" cy="55" r="28" stroke="var(--gold)" stroke-width="2" stroke-dasharray="6 4" />
+        <path d="M25 26 L31 32 M84 25 L78 31 M86 84 L80 78" stroke="var(--orange)" stroke-width="2" />
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="issue-row">
+            <span class="issue-sticker" id="hero-tag">PORTFÓLIO · 2026</span>
+            <span class="mono hero-loc" id="hero-location">São José do Rio Preto, SP</span>
+          </div>
+
+          <h1 class="hero-title">
+            Pedro <span class="title-highlight">dos Anjos</span>
+          </h1>
+
+          <p class="hero-role" id="hero-role">Desenvolvedor Back-end · Java &amp; Spring Boot</p>
+
+          <p class="hero-bio" id="hero-bio"></p>
+
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-flame">Ver projetos</a>
+            <a id="hero-github-link" href="https://github.com/PedroAnjosPS" target="_blank" rel="noopener noreferrer" class="btn btn-cobalt">
+              GitHub ↗
+            </a>
+            <a id="hero-linkedin-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              LinkedIn ↗
+            </a>
+            <button id="btn-hero-copy-email" type="button" class="btn btn-ghost">
+              Copiar e-mail
+            </button>
+          </div>
+
+          <!-- Status atual compacto -->
+          <div class="status-bar">
+            <span class="status-indicator" aria-hidden="true"></span>
+            <div>
+              <strong id="card-status">Estagiário de Suporte N2 na Consumer</strong>
+              <span class="mono">
+                <b id="stat-repos">32</b> repositórios · foco <b id="stat-primary-lang">Java</b> · <b id="stat-followers">6</b> seguidores
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Moldura de Perfil com a Foto do Pedro -->
+        <aside class="poster-stage" aria-label="Foto de Pedro dos Anjos">
+          <div class="poster-frame">
+            <div class="poster-topbar">
+              <span class="pixel-tag">PEDRO DOS ANJOS</span>
+              <div class="barcode-box" aria-hidden="true">
+                <span class="barcode-bars"></span>
+                <span class="mono">2026</span>
+              </div>
+            </div>
+
+            <div class="poster-art-wrap portrait-wrap">
+              <img
+                id="profile-avatar"
+                src="https://avatars.githubusercontent.com/u/157439348?v=4"
+                alt="Foto de perfil de Pedro dos Anjos"
+                width="460"
+                height="460"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </div>
+
+            <div class="poster-footer">
+              <div class="console-pills" id="core-stack-strip"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SOBRE MIM -->
+    <section id="sobre" class="section section-band">
+      <!-- Silhueta de fundo: Controle Super Nintendo (SNES) -->
+      <svg class="bg-deco deco-snes" viewBox="0 0 280 135" fill="none" aria-hidden="true">
+        <path d="M72 22 H208 C242 22 266 44 266 74 C266 104 242 124 210 124 C190 124 176 116 164 108 H116 C104 116 90 124 70 124 C38 124 14 104 14 74 C14 44 38 22 72 22 Z" stroke="var(--cobalt-bright)" stroke-width="2.2" />
+        <path d="M44 22 C54 12 84 12 96 22 M184 22 C196 12 226 12 236 22" stroke="var(--cobalt-bright)" stroke-width="2" />
+        <!-- D-Pad -->
+        <path d="M62 52 H74 V64 H86 V76 H74 V88 H62 V76 H50 V64 H62 Z" stroke="var(--gold)" stroke-width="1.8" />
+        <!-- Select / Start inclinados -->
+        <line x1="116" y1="84" x2="128" y2="74" stroke="var(--orange)" stroke-width="3" stroke-linecap="round" />
+        <line x1="142" y1="84" x2="154" y2="74" stroke="var(--orange)" stroke-width="3" stroke-linecap="round" />
+        <!-- 4 Botões SNES -->
+        <circle cx="210" cy="54" r="8" stroke="var(--cobalt-bright)" stroke-width="2" />
+        <circle cx="230" cy="72" r="8" stroke="var(--crimson)" stroke-width="2" />
+        <circle cx="210" cy="90" r="8" stroke="var(--gold)" stroke-width="2" />
+        <circle cx="190" cy="72" r="8" stroke="var(--orange)" stroke-width="2" />
+      </svg>
+
+      <div class="container">
+        <div class="section-head">
+          <span class="section-pill pill-gold">SOBRE</span>
+          <h2>Um pouco sobre mim</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text" id="about-paragraphs"></div>
+
+          <aside class="shelf-card">
+            <div class="shelf-art">
+              <img
+                src="assets/retro-shelf.jpg"
+                alt="Ilustração decorativa retrô com cartucho, memory card, CD, anel dourado, Triforce e capacete do Mega Man X"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="spec-body">
+              <div class="spec-title-row">
+                <span class="pixel-tag">RESUMO</span>
+                <span class="triforce-mini" aria-hidden="true">▲</span>
+              </div>
+              <dl class="spec-list" id="player-spec-list"></dl>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS EM DESTAQUE -->
+    <section id="projetos" class="section">
+      <!-- Silhueta de fundo: Fita / Cartucho 16-bit -->
+      <svg class="bg-deco deco-cartridge" viewBox="0 0 210 180" fill="none" aria-hidden="true">
+        <path d="M26 18 H184 C192 18 196 24 196 32 V146 H178 V164 H32 V146 H14 V32 C14 24 18 18 26 18 Z" stroke="var(--orange)" stroke-width="2.2" />
+        <!-- Ranhuras laterais -->
+        <path d="M22 44 H42 M22 56 H42 M22 68 H42 M168 44 H188 M168 56 H188 M168 68 H188" stroke="var(--orange)" stroke-width="1.8" />
+        <!-- Etiqueta da fita -->
+        <rect x="52" y="34" width="106" height="82" rx="5" stroke="var(--gold)" stroke-width="2" />
+        <path d="M52 78 L158 58" stroke="var(--cobalt-bright)" stroke-width="2" />
+        <path d="M52 90 L158 70" stroke="var(--crimson)" stroke-width="2" />
+        <!-- Pinos inferiores -->
+        <path d="M48 148 V162 M64 148 V162 M80 148 V162 M96 148 V162 M112 148 V162 M128 148 V162 M144 148 V162 M160 148 V162" stroke="var(--gold)" stroke-width="1.6" />
+      </svg>
+
+      <!-- Silhueta de fundo: Console PlayStation 1 -->
+      <svg class="bg-deco deco-ps1" viewBox="0 0 250 175" fill="none" aria-hidden="true">
+        <rect x="16" y="20" width="218" height="134" rx="8" stroke="var(--cobalt-bright)" stroke-width="2.2" />
+        <line x1="76" y1="20" x2="76" y2="154" stroke="var(--cobalt-bright)" stroke-width="1.5" stroke-dasharray="4 4" />
+        <line x1="174" y1="20" x2="174" y2="154" stroke="var(--cobalt-bright)" stroke-width="1.5" stroke-dasharray="4 4" />
+        <!-- Tampa do CD -->
+        <circle cx="125" cy="87" r="46" stroke="var(--gold)" stroke-width="2.2" />
+        <circle cx="125" cy="87" r="14" stroke="var(--cobalt-bright)" stroke-width="1.6" />
+        <!-- Botões Power / Reset / Open -->
+        <circle cx="46" cy="122" r="13" stroke="var(--orange)" stroke-width="2" />
+        <circle cx="46" cy="94" r="6" stroke="var(--cobalt-bright)" stroke-width="1.6" />
+        <circle cx="204" cy="122" r="13" stroke="var(--gold)" stroke-width="2" />
+      </svg>
+
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-pill pill-flame">PROJETOS</span>
+            <h2>Projetos em destaque</h2>
+          </div>
+          <p class="section-note">
+            Seleção dos projetos que melhor mostram minha evolução em Back-end, Full-Stack, Front-end e jogos. Clique em <strong>Ver detalhes</strong> para saber mais.
+          </p>
+        </div>
+
+        <div class="cartridge-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- TECNOLOGIAS E ESTUDOS -->
+    <section id="stack" class="section section-band">
+      <!-- Silhueta de fundo: Controle Nintendo 64 -->
+      <svg class="bg-deco deco-n64" viewBox="0 0 240 210" fill="none" aria-hidden="true">
+        <path d="M56 26 H184 C208 26 226 48 224 84 L214 166 C212 182 198 188 188 182 C178 176 174 152 168 124 H144 L138 178 C136 194 128 198 120 198 C112 198 104 194 102 178 L96 124 H72 C66 152 62 176 52 182 C42 188 28 182 26 166 L16 84 C14 48 32 26 56 26 Z" stroke="var(--cobalt-bright)" stroke-width="2.2" />
+        <!-- D-Pad -->
+        <path d="M46 58 H58 V70 H70 V82 H58 V94 H46 V82 H34 V70 H46 Z" stroke="var(--gold)" stroke-width="1.8" />
+        <!-- Analógico central -->
+        <circle cx="120" cy="112" r="16" stroke="var(--orange)" stroke-width="2" />
+        <circle cx="120" cy="112" r="6" stroke="var(--gold)" stroke-width="1.8" />
+        <!-- Start vermelho -->
+        <circle cx="120" cy="70" r="7" stroke="var(--crimson)" stroke-width="2" />
+        <!-- Botões C + A/B -->
+        <circle cx="182" cy="54" r="5" stroke="var(--gold)" stroke-width="1.6" />
+        <circle cx="194" cy="66" r="5" stroke="var(--gold)" stroke-width="1.6" />
+        <circle cx="182" cy="78" r="5" stroke="var(--gold)" stroke-width="1.6" />
+        <circle cx="170" cy="66" r="5" stroke="var(--gold)" stroke-width="1.6" />
+        <circle cx="164" cy="96" r="7" stroke="var(--cobalt-bright)" stroke-width="1.8" />
+        <circle cx="150" cy="84" r="6" stroke="var(--orange)" stroke-width="1.8" />
+      </svg>
+
+      <!-- Silhueta de fundo: Triforce -->
+      <svg class="bg-deco deco-triforce" viewBox="0 0 140 124" fill="none" aria-hidden="true">
+        <polygon points="70,8 40,60 100,60" stroke="var(--gold)" stroke-width="2.4" />
+        <polygon points="40,62 10,114 70,114" stroke="var(--gold)" stroke-width="2.4" />
+        <polygon points="100,62 70,114 130,114" stroke="var(--gold)" stroke-width="2.4" />
+      </svg>
+
+      <div class="container">
+        <div class="section-head">
+          <span class="section-pill pill-cobalt">TECNOLOGIAS</span>
+          <h2>Stack e próximos estudos</h2>
+        </div>
+
+        <div class="stack-layout">
+          <div class="skills-grid" id="skills-grid"></div>
+
+          <aside class="stage-panel">
+            <div class="stage-header">
+              <span class="pixel-tag">ESTUDOS</span>
+              <span class="mono">Trilha Back-end Java</span>
+            </div>
+            <ul class="stage-list" id="quest-list"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPOSITÓRIOS DO GITHUB -->
+    <section id="repositorios" class="section">
+      <!-- Silhueta de fundo: Memory Card PS1/PS2 -->
+      <svg class="bg-deco deco-memcard" viewBox="0 0 140 175" fill="none" aria-hidden="true">
+        <path d="M22 14 H102 L120 30 V152 C120 158 116 162 110 162 H22 C16 162 12 158 12 152 V24 C12 18 16 14 22 14 Z" stroke="var(--cobalt-bright)" stroke-width="2.2" />
+        <rect x="28" y="34" width="76" height="62" rx="4" stroke="var(--gold)" stroke-width="1.8" />
+        <path d="M28 52 H104 M28 66 H82" stroke="var(--cobalt-bright)" stroke-width="1.6" />
+        <!-- Ranhuras superiores e pinos -->
+        <path d="M36 144 V160 M50 144 V160 M64 144 V160 M78 144 V160 M92 144 V160" stroke="var(--orange)" stroke-width="2" />
+      </svg>
+
+      <!-- Silhueta de fundo: Capacete Mega Man X -->
+      <svg class="bg-deco deco-megaman" viewBox="0 0 180 170" fill="none" aria-hidden="true">
+        <path d="M32 108 C28 56 54 22 92 22 C130 22 156 56 152 108 C150 132 138 146 124 150 L118 112 C110 100 100 94 92 94 C84 94 74 100 66 112 L60 150 C46 146 34 132 32 108 Z" stroke="var(--cobalt-bright)" stroke-width="2.2" />
+        <!-- Crista central -->
+        <path d="M78 23 L84 62 H100 L106 23" stroke="var(--cobalt-bright)" stroke-width="1.8" />
+        <!-- Gema vermelha na testa -->
+        <polygon points="92,42 102,54 92,68 82,54" stroke="var(--crimson)" stroke-width="2.2" />
+        <!-- Protetores de ouvido -->
+        <circle cx="34" cy="96" r="14" stroke="var(--gold)" stroke-width="1.8" />
+        <circle cx="150" cy="96" r="14" stroke="var(--gold)" stroke-width="1.8" />
+      </svg>
+
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-pill pill-gold">GITHUB</span>
+            <h2>Todos os repositórios</h2>
+          </div>
+          <span class="mono sync-badge" id="github-sync-status">Sincronizando GitHub...</span>
+        </div>
+
+        <div class="memcard-shell">
+          <div class="area-tabs" id="area-tabs" role="tablist" aria-label="Filtrar repositórios por categoria"></div>
+
+          <div class="repo-toolbar">
+            <div class="repo-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input
+                id="repo-search-input"
+                type="search"
+                placeholder="Buscar por nome, linguagem ou descrição..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="repo-filters-inline">
+              <select id="repo-lang-select" aria-label="Filtrar por linguagem">
+                <option value="all">Todas linguagens</option>
+              </select>
+
+              <select id="repo-sort" aria-label="Ordenar repositórios">
+                <option value="updated">Mais recentes</option>
+                <option value="stars">Mais estrelas</option>
+                <option value="name">A – Z</option>
+              </select>
+
+              <label class="check-pill">
+                <input id="toggle-only-described" type="checkbox" />
+                <span>Só com descrição</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="repo-meta-bar mono">
+            <span id="repo-counter">Carregando...</span>
+            <button id="btn-clear-filters" type="button" class="link-reset" hidden>Limpar filtros</button>
+          </div>
+
+          <div class="repo-list" id="repo-list"></div>
+
+          <div class="repo-pagination" id="repo-pagination" hidden>
+            <button id="btn-show-more" type="button" class="btn btn-cobalt btn-sm" hidden></button>
+            <button id="btn-show-less" type="button" class="btn btn-outline btn-sm" hidden>Recolher lista</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section section-band">
+      <!-- Silhueta de fundo: Console Mega Drive -->
+      <svg class="bg-deco deco-megadrive" viewBox="0 0 260 180" fill="none" aria-hidden="true">
+        <rect x="18" y="26" width="224" height="132" rx="12" stroke="var(--orange)" stroke-width="2.2" />
+        <!-- Disco/anel central característico do Mega Drive -->
+        <circle cx="144" cy="94" r="46" stroke="var(--gold)" stroke-width="2.2" />
+        <circle cx="144" cy="94" r="30" stroke="var(--crimson)" stroke-width="1.8" stroke-dasharray="18 10" />
+        <!-- Slot de cartucho -->
+        <rect x="92" y="42" width="104" height="16" rx="3" stroke="var(--cobalt-bright)" stroke-width="2" />
+        <!-- Aletas de ventilação e controles Power/Reset -->
+        <path d="M36 44 H74 M36 54 H74 M36 64 H74 M36 74 H74" stroke="var(--orange)" stroke-width="1.8" />
+        <rect x="38" y="102" width="26" height="14" rx="2" stroke="var(--gold)" stroke-width="1.8" />
+        <rect x="38" y="124" width="18" height="10" rx="2" stroke="var(--crimson)" stroke-width="1.8" />
+      </svg>
+
+      <div class="container">
+        <div class="contact-banner">
+          <div class="contact-stripe" aria-hidden="true"></div>
+          <div class="contact-inner">
+            <div class="contact-copy">
+              <span class="section-pill pill-flame">CONTATO</span>
+              <h2>Vamos conversar?</h2>
+              <p>
+                Estou aberto a oportunidades como Desenvolvedor Back-end ou Full-Stack Júnior, estágios em desenvolvimento e trocas de ideia sobre Java, Spring Boot e tecnologia.
+              </p>
+            </div>
+
+            <div class="contact-actions">
+              <a id="contact-email-link" href="mailto:phpsanches@gmail.com" class="btn btn-flame">
+                Enviar e-mail
+              </a>
+              <button id="btn-copy-email" type="button" class="btn btn-gold">
+                Copiar: <span class="mono" id="copy-email-label">phpsanches@gmail.com</span>
+              </button>
+              <a id="contact-linkedin-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-cobalt">
+                LinkedIn ↗
+              </a>
+              <a id="contact-github-link" href="https://github.com/PedroAnjosPS" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="mono">© <span id="footer-year"></span> Pedro dos Anjos · São José do Rio Preto, SP</span>
+      <span class="mono">HTML · CSS · JavaScript</span>
+    </div>
+  </footer>
+
+  <!-- Modal nativo de detalhes do projeto -->
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <div>
+          <span class="pixel-tag dialog-badge" id="dialog-badge"></span>
+          <h3 id="dialog-title"></h3>
+        </div>
+        <button id="btn-close-dialog" class="icon-btn" type="button" aria-label="Fechar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <p class="dialog-tagline" id="dialog-tagline"></p>
+        <p class="dialog-desc" id="dialog-description"></p>
+
+        <div class="dialog-block">
+          <h4 class="pixel-tag">DETALHES TÉCNICOS</h4>
+          <ul class="dialog-highlights" id="dialog-highlights"></ul>
+        </div>
+
+        <div class="dialog-block">
+          <h4 class="pixel-tag">TECNOLOGIAS</h4>
+          <div class="chip-row" id="dialog-stack"></div>
+        </div>
+
+        <p class="mono dialog-meta" id="dialog-meta"></p>
+      </div>
+
+      <div class="dialog-foot">
+        <a id="dialog-live-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-flame btn-sm" hidden>
+          Abrir online ↗
+        </a>
+        <a id="dialog-repo-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-cobalt btn-sm">
+          Ver código no GitHub ↗
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
